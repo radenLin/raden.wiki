@@ -1,0 +1,2 @@
+Welcome to the Raden wiki!
+hey everyone so I'm new to the GitHub scene and I'm still learning how the app works and everything, i'm also new to the whole coding and analysis part of the tech world too so if there is anything you would recommend me to use to help learn and further gain knowledge on this subject please feel free to lmk and I'm interested to learning and one day being apart of some projects
